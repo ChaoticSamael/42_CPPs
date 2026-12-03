@@ -1,7 +1,7 @@
 .PHONY: all, clean, fclean, re, debug
 
 NAME = BraiiiiiiinnnzzzZ
-FLAGS = -Wall -Werror -Wextra -std=c++98
+FLAGS = -Wall -Werror -Wextra -std=c++98 -g3
 # DEBUG = -g3 -pthread
 # DEBUG = -g3 -fsanitize=address
 

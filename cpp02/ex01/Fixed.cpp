@@ -13,7 +13,6 @@ Fixed::Fixed(const Fixed &other)
 	std::cout
 	<< "Copy constructor called"
 	<< std::endl;
-	// operator=(other);
 	*this = other;
 }
 
@@ -71,10 +70,7 @@ int Fixed::toInt(void) const
 
 float Fixed::toFloat(void) const
 {
-	float pw = 1;
-	for (int i = 0; i < _fBits; i++)
-		pw *= 2;
-	return _value / pw;
+	return (float)_value / (1 << _fBits);
 }
 
 std::ostream&	operator<<(std::ostream& out, const Fixed& n)
