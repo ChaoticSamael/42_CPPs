@@ -32,12 +32,12 @@ public:
 	Fixed operator/(const Fixed &);
 
 	// INCREMENT OPERATORS ~
-	Fixed operator++();
-	Fixed &operator++(int);
+	Fixed operator++(int);
+	Fixed &operator++();
 
 	// DECREMENT OPERATORS ~
-	Fixed operator--();
-	Fixed &operator--(int);
+	Fixed operator--(int);
+	Fixed &operator--();
 
 	int getRawBits(void) const;
 	void setRawBits(int const raw);

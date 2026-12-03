@@ -131,31 +131,31 @@ Fixed Fixed::operator/(const Fixed &other)
 }
 
 // INCREMENT OPERATORS ~
-Fixed Fixed::operator++()
+Fixed Fixed::operator++(int _)
 {
+	(void)_;
 	Fixed ret(*this);
 	this->_value = _value + 1;
 	return ret;
 }
 
-Fixed &Fixed::operator++(int _)
+Fixed &Fixed::operator++()
 {
-	(void)_;
 	this->_value = _value + 1;
 	return *this;
 }
 
 // DECREMENT OPERATORS ~
-Fixed Fixed::operator--()
+Fixed Fixed::operator--(int _)
 {
+	(void)_;
 	Fixed ret(*this);
 	this->_value = _value - 1;
 	return ret;
 }
 
-Fixed &Fixed::operator--(int _)
+Fixed &Fixed::operator--()
 {
-	(void)_;
 	this->_value = _value - 1;
 	return *this;
 }
