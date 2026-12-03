@@ -135,7 +135,7 @@ Fixed Fixed::operator++(int _)
 {
 	(void)_;
 	Fixed ret(*this);
-	this->_value = _value + 1;
+	_value++;
 	return ret;
 }
 
@@ -150,7 +150,7 @@ Fixed Fixed::operator--(int _)
 {
 	(void)_;
 	Fixed ret(*this);
-	this->_value = _value - 1;
+	_value--;
 	return ret;
 }
 
