@@ -1,6 +1,9 @@
+#ifndef FRAGTRAP_HPP
+#define FRAGTRAP_HPP
+
 #include "ClapTrap.hpp"
 
-class FragTrap : public ClapTrap
+class FragTrap : virtual public ClapTrap
 {
 private:
 	/* data */
@@ -12,3 +15,5 @@ public:
 	~FragTrap();
 	void highFivesGuys();
 };
+
+#endif

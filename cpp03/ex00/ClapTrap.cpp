@@ -2,6 +2,12 @@
 
 ClapTrap::ClapTrap() : _name("default")
 {
+	_hitPoints = 10;
+	_energyPoints = 10;
+	_attackDamage = 0;
+	std::cout
+		<< "Default ClapTrap Constructor Called"
+		<< std::endl;
 }
 
 ClapTrap::ClapTrap(std::string name) : _name(name)
@@ -10,16 +16,18 @@ ClapTrap::ClapTrap(std::string name) : _name(name)
 	_energyPoints = 10;
 	_attackDamage = 0;
 	std::cout
-		<< "Defeault ClapTrap Constructor Called"
+		<< "Name ClapTrap Constructor Called"
 		<< std::endl;
 }
 
-ClapTrap::ClapTrap(const ClapTrap &other)
+ClapTrap::ClapTrap(const ClapTrap &other) : _name(other._name)
 {
-	this->_name = other._name;
 	this->_hitPoints = other._hitPoints;
 	this->_energyPoints = other._energyPoints;
 	this->_attackDamage = other._attackDamage;
+	std::cout
+		<< "Copy ClapTrap Constructor Called"
+		<< std::endl;
 }
 
 ClapTrap &ClapTrap::operator=(const ClapTrap &other)

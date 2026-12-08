@@ -1,3 +1,6 @@
+#ifndef CLAPTRAP_HPP
+#define CLAPTRAP_HPP
+
 #include <string>
 #include <iomanip>
 #include <iostream>
@@ -31,3 +34,5 @@ public:
 	unsigned int getEnergyPoints(void);
 	unsigned int getAttackDamage(void);
 };
+
+#endif

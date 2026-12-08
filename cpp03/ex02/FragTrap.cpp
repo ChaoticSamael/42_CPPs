@@ -39,4 +39,7 @@ void FragTrap::highFivesGuys()
 
 FragTrap::~FragTrap()
 {
+	std::cout
+		<< "FragTrap Destructor Called"
+		<< std::endl;
 }

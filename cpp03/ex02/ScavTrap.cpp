@@ -39,4 +39,7 @@ void ScavTrap::guardGate()
 
 ScavTrap::~ScavTrap()
 {
+	std::cout
+		<< "ScavTrap Destructor Called"
+		<< std::endl;
 }

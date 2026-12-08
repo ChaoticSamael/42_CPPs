@@ -1,26 +1,127 @@
-#include "ClapTrap.hpp"
-#include "ScavTrap.hpp"
+// #include "ClapTrap.hpp"
+// #include "ScavTrap.hpp"
+// #include <iostream>
+
+// int main()
+// {
+// 	ClapTrap doctor("The Doctor");
+// 	ClapTrap master("The Master");
+
+// 	doctor.attack("The Master");
+// 	doctor.takeDamage(7);
+// 	doctor.beRepaired(4);
+// 	doctor.takeDamage(7);
+// 	doctor.beRepaired(2);
+// 	doctor.attack("The Master");
+// 	doctor.takeDamage(3);
+
+// 	master.attack("The Doctor");
+// 	master.takeDamage(9);
+// 	for (int i = 0; i < 6; i++)
+// 	{
+// 		master.beRepaired(1);
+// 		master.attack("The Doctor");
+// 	}
+// 	master.attack("The Doctor");
+// }
+
+#include "DiamondTrap.hpp"
 #include <iostream>
 
 int main()
 {
-	ClapTrap doctor("The Doctor");
-	ClapTrap master("The Master");
+	ClapTrap ctrap("CT_1");
 
-	doctor.attack("The Master");
-	doctor.takeDamage(7);
-	doctor.beRepaired(4);
-	doctor.takeDamage(7);
-	doctor.beRepaired(2);
-	doctor.attack("The Master");
-	doctor.takeDamage(3);
+	ctrap.attack("Target 1");
+	ctrap.takeDamage(7);
+	ctrap.beRepaired(4);
+	ctrap.takeDamage(7);
+	ctrap.beRepaired(2);
+	ctrap.attack("Target 1");
+	ctrap.takeDamage(3);
 
-	master.attack("The Doctor");
-	master.takeDamage(9);
+	ClapTrap ctrap2("CT_2");
+	ctrap2.attack("Target 2");
+	ctrap2.takeDamage(9);
 	for (int i = 0; i < 6; i++)
 	{
-		master.beRepaired(1);
-		master.attack("The Doctor");
+		ctrap2.beRepaired(1);
+		ctrap2.attack("Target 2");
 	}
-	master.attack("The Doctor");
+
+	ScavTrap strap("ST_1");
+
+	strap.attack("Target 3");
+	strap.guardGate();
+	strap.takeDamage(70);
+	strap.beRepaired(30);
+	strap.takeDamage(70);
+	strap.beRepaired(2);
+	strap.attack("Target 3");
+	strap.takeDamage(3);
+	strap.guardGate();
+
+	ScavTrap strap2("ST_2");
+	strap2.attack("Target 4");
+	strap2.takeDamage(9);
+	strap2.guardGate();
+	for (int i = 0; i < 20; i++)
+	{
+		strap2.beRepaired(42);
+		strap2.attack("Target 4");
+		strap2.guardGate();
+	}
+
+	FragTrap ftrap("FT_1");
+
+	ftrap.attack("Target 5");
+	ftrap.highFivesGuys();
+	ftrap.takeDamage(70);
+	ftrap.beRepaired(30);
+	ftrap.takeDamage(70);
+	ftrap.beRepaired(2);
+	ftrap.attack("Target 5");
+	ftrap.takeDamage(3);
+	ftrap.highFivesGuys();
+
+	FragTrap ftrap2("FT_2");
+	ftrap2.attack("Target 6");
+	ftrap2.takeDamage(9);
+	ftrap2.attack("Target 6");
+	ftrap2.highFivesGuys();
+	ftrap2.attack("Target 6");
+	for (int i = 0; i < 35; i++)
+	{
+		ftrap2.beRepaired(42);
+		ftrap2.attack("Target 6");
+		ftrap2.highFivesGuys();
+	}
+
+	DiamondTrap dtrap("DT_1");
+
+	dtrap.attack("Target 7");
+	dtrap.guardGate();
+	dtrap.highFivesGuys();
+	dtrap.whoAmI();
+	dtrap.takeDamage(70);
+	dtrap.beRepaired(30);
+	dtrap.takeDamage(70);
+	dtrap.beRepaired(2);
+	dtrap.attack("Target 7");
+	dtrap.takeDamage(3);
+	dtrap.highFivesGuys();
+	dtrap.guardGate();
+
+	DiamondTrap dtrap2("DT_2");
+	for (int i = 0; i < 11; i++)
+	{
+		dtrap2.attack("Target 8");
+		dtrap2.beRepaired(42);
+		dtrap2.guardGate();
+		dtrap2.highFivesGuys();
+		dtrap2.whoAmI();
+	}
+
+	ScavTrap *F = new DiamondTrap("pepe");
+	delete F;
 }

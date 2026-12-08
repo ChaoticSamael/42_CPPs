@@ -7,8 +7,7 @@ all: $(NAME)
 
 SRC = main.cpp ClapTrap.cpp \
 ClapTrapGetters.cpp ClapTrapSetters.cpp \
-FragTrap.cpp FragTrap.hpp\
-ScavTrap.cpp
+FragTrap.cpp ScavTrap.cpp
 
 OBJ = $(SRC:%.cpp=obj/%.o)
 
