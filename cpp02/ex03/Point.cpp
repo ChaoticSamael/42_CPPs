@@ -18,7 +18,18 @@ Point::~Point()
 
 Point &Point::operator=(const Point &other)
 {
+	(void)other;
 	// this->_x = other._x;
 	// this->_y = other._y;
 	return *this;
+}
+
+const Fixed Point::getX()
+{
+	return _x;
+}
+
+const Fixed Point::getY()
+{
+	return _y;
 }

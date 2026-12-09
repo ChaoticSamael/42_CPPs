@@ -1,33 +1,12 @@
-#include "Fixed.hpp"
+#include "Point.hpp"
 #include <iostream>
 
-int main(void)
+int main(/*int argc, char **argv*/)
 {
-	Fixed a;
-	Fixed const b(Fixed(5.05f) * Fixed(2));
-
-	std::cout << a << std::endl;
-	std::cout << ++a << std::endl;
-	std::cout << a << std::endl;
-	std::cout << a++ << std::endl;
-	std::cout << a << std::endl;
-
-	std::cout << b << std::endl;
-
-	std::cout << Fixed::max(a, b) << std::endl;
-
+	Point a(0, 0);
+	Point b(2, 0);
+	Point c(2, 2);
+	Point p(1, 0);
+	bsp(a, b, c, p);
 	return 0;
 }
-
-// int main()
-// {
-// 	Fixed a(7);
-// 	Fixed b(2);
-
-// 	std::cout << a << "+" << b << "=" << a+b << std::endl;
-// 	std::cout << a << "-" << b << "=" << a-b << std::endl;
-// 	std::cout << a << "*" << b << "=" << a*b << std::endl;
-// 	std::cout << a << "/" << b << "=" << a/b << std::endl;
-
-// 	return 0;
-// }
